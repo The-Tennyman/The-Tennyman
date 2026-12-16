@@ -25,4 +25,4 @@ Cybersecurity Analyst and Governance, Risk, and Compliance (GRC) professional co
 
 #### 📫 Connect
 - **Location:** Atlanta, GA
-- **LinkedIn:** linkedin.com/in/tennywilliams
+- **LinkedIn:** [linkedin.com/in/tennywilliams](https://www.linkedin.com/in/tennywilliams)
